@@ -113,7 +113,7 @@ app.post('/bfhl', (req, res) => {
  * A simple root endpoint to confirm the API is running.
  */
 app.get('/', (req, res) => {
-    res.status(200).send('VIT Full Stack Question Paper API is running. Use POST /bfhl to submit data.');
+    res.status(200).send('VIT Full Stack Question Paper API is running. Ritesh Pradhan [22BAI1055] ritesh.pradhan2022@vitstudent.ac.in. Use POST /bfhl to submit data.');
 });
 
 
