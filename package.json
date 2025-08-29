@@ -1,20 +1,21 @@
 {
-  "name": "node-express-api",
-  "description": "Simple api sample in Node",
+  "name": "vit-bfhl-api",
   "version": "1.0.0",
-  "private": true,
+  "description": "A REST API for the VIT Full Stack assessment by Bajaj Finserv Health.",
   "main": "index.js",
-  "type": "module",
   "scripts": {
-    "dev": "nodemon index.js",
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "Google LLC",
-  "license": "Apache-2.0",
+  "keywords": [
+    "api",
+    "nodejs",
+    "express",
+    "vit"
+  ],
+  "author": "Ritesh Pradhan",
+  "license": "ISC",
   "dependencies": {
-    "express": "^4.21.2"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.1"
+    "express": "^4.18.2"
   }
 }
